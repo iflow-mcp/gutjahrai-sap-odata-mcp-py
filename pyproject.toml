@@ -1,0 +1,21 @@
+[project]
+name = "iflow-mcp_gutjahrai-sap-odata-mcp-py"
+version = "1.0.0"
+description = "Connect any AI assistant to your SAP system via OData services"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "gutjahrai", email = "noreply@example.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+iflow-mcp_gutjahrai-sap-odata-mcp-py = "mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

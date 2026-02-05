@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_gutjahrai-sap-odata-mcp-py = mcp_server:main
